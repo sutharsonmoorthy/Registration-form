@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Registration Form</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="form-container">
+    <h2>Goal Zone Turf</h2>
+
+    <form id="registrationForm">
+      <input type="text" id="name" placeholder="Name">
+      <div class="error" id="nameError"></div>
+
+      <input type="text" id="email" placeholder="Email">
+      <div class="error" id="emailError"></div>
+
+      <input type="password" id="password" placeholder="Password">
+      <div class="error" id="passwordError"></div>
+
+      <select id="time">
+        <option value="">Select Time Slot</option>
+        <option>09:00 AM - 12:00 PM</option>
+        <option>03:00 PM - 05:00 PM</option>
+        <option>05:00 PM - 08:00 PM</option>
+      </select>
+      <div class="error" id="timeError"></div>
+
+      <button type="submit" id="submitBtn" disabled>Book Your Slot</button>
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
